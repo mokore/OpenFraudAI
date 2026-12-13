@@ -16,5 +16,10 @@ docs/
 models/*.pkl
 models/*.joblib
 
+research/
+
 .DS_Store
 Thumbs.db
+
+# Generated experimental partition assignments
+data/splits/*.csv
